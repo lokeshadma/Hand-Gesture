@@ -1,1 +1,1 @@
-# Hand-Gesture
+Gesture Control Presenter is an AI-powered presentation control system that uses Computer Vision to detect hand gestures through a webcam. Built with Python, OpenCV, MediaPipe, and PyAutoGUI, it enables hands-free slide navigation, presentation start/exit, and real-time gesture recognition, making presentations smarter and more interactive
